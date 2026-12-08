@@ -1,0 +1,9 @@
+# /Ultrasmile Dentistry & Implant Centre/
+
+Canonical Origin: https://haseeb-demo.github.io/ultrasmile-dentistry-implant-centre
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/ultrasmile-dentistry-implant-centre/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/ultrasmile-dentistry-implant-centre/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/ultrasmile-dentistry-implant-centre/robots.txt): Crawler rules and permissions.
